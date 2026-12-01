@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @paguun
 - 👀 I’m interested in Emacs, and scheme.
-- 🌱 I’m currently learning Emacs, and scheme.
+- 🌱 I’m currently 
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
